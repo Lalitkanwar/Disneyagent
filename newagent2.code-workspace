@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../newagent2"
+		},
+		{
+			"path": "skills"
+		},
+		{
+			"path": "client"
+		}
+	],
+	"settings": {}
+}
